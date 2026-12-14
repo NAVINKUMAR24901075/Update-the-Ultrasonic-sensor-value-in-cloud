@@ -1,5 +1,9 @@
 # Update-the-Ultrasonic-sensor-value-in-Things Mate
 
+## Name : NAVINKUMAR.S
+
+## Register No : 212224110041
+
 # AIM:
 To upload the Ultrasonic sensor value in the Things mate using Arduino controller.
 
